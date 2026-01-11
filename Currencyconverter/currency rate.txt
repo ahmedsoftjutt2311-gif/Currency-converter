@@ -1,0 +1,8 @@
+1USD='28O' PKR.
+1EUR='310' EUR.
+1AED='70'PKR.
+1CNY='40' PKR.
+
+
+
+
